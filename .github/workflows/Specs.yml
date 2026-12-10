@@ -17,15 +17,15 @@ jobs:
         run: echo "ImageVersion=$ImageVersion"  >> $GITHUB_ENV
 
       - name: Checkout git
-        uses: actions/checkout@v1
+        uses: actions/checkout@v1.2.0
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@v1.348.0
         if: ${{ matrix.ruby != 'system' }}
         with:
           ruby-version: ${{ matrix.ruby }}
 
-      - uses: actions/cache@v2
+      - uses: actions/cache@v6.1.0
         with:
           path: vendor/bundle
           key: gems@v1-${{ matrix.os }}-${{ env.ImageVersion }}-Ruby${{ matrix.ruby }}-${{ hashFiles('Gemfile.lock') }}
