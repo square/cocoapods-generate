@@ -4,16 +4,16 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/Specs.yml':
-        - 'actions/cache@v2'
+        - 'actions/cache@v2.1.8'
         - 'actions/checkout@v1.2.0'
         - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v1.2.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
-    'actions/cache@v2':
-        ref: 'v2'
-        commit: 'sha1-8492260343ad570701412c2f464a5877dc76bace'
+    'actions/cache@v2.1.8':
+        ref: 'v2.1.8'
+        commit: 'sha1-2b250bc32ad02700b996b496c14ac8c2840a2991'
         owner_id: 44036562
         repo_id: 215566462
     'actions/checkout@v1.2.0':
